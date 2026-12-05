@@ -35,13 +35,37 @@
      1. DYNAMIC STRINGS (English). Arabic lives in i18n-ar.js
      ====================================================================== */
   var EN = {
-    'st.black-galaxy': 'Black Galaxy', 'st.absolute-black': 'Absolute Black', 'st.tan-brown': 'Tan Brown',
-    'st.steel-grey': 'Steel Grey', 'st.kashmir-white': 'Kashmir White', 'st.calacatta': 'Calacatta',
-    'st.carrara': 'Carrara', 'st.crema-marfil': 'Crema Marfil', 'st.emperador-dark': 'Emperador Dark',
-    'st.nero-marquina': 'Nero Marquina',
-    'type.granite': 'Granite', 'type.marble': 'Marble',
-    'origin.india': 'India', 'origin.italy': 'Italy', 'origin.spain': 'Spain',
+    'st.p-white': 'P White',
+    'st.cheema-pink': 'Cheema Pink',
+    'st.crystal-yellow': 'Crystal Yellow',
+    'st.black-marquino': 'Black Marquino',
+    'st.black-galaxy': 'Black Galaxy',
+    'st.absolute-black': 'Black Absolute',
+    'st.carara-white': 'Carara White',
+    'st.arabescato-white': 'Arabescato White',
+    'st.calacatta-gold': 'Calacatta Gold',
+    'st.star-white': 'Star White',
+    'st.flower-white': 'Flower White',
+    'st.pure-white': 'Pure White',
+    'type.granite': 'Granite', 'type.porcelain': 'Porcelain', 'type.quartz': 'Quartz', 'type.marble': 'Marble',
+    'origin.india': 'India',
 
+    'sd.p-white.tone': 'White with grey and black specks',
+    'sd.p-white.fin': 'Polished · Leathered · Flamed',
+    'sd.p-white.best': 'Countertops · Floors · Stairs',
+    'sd.p-white.desc': 'A bright salt-and-pepper granite — crisp white with grey and black grains. Hard-wearing and easy to live with.',
+    'sd.cheema-pink.tone': 'Rosy pink with grey and black grains',
+    'sd.cheema-pink.fin': 'Polished · Flamed',
+    'sd.cheema-pink.best': 'Floors · Stairs · Countertops',
+    'sd.cheema-pink.desc': 'A warm pink granite with an even grain — a popular choice for floors, steps and outdoor areas.',
+    'sd.crystal-yellow.tone': 'Golden yellow with black crystals',
+    'sd.crystal-yellow.fin': 'Polished · Flamed',
+    'sd.crystal-yellow.best': 'Countertops · Floors · Cladding',
+    'sd.crystal-yellow.desc': 'Sunny golden-yellow granite with bold black crystals that bring warmth to any space.',
+    'sd.black-marquino.tone': 'Black with silver-white waves',
+    'sd.black-marquino.fin': 'Polished · Leathered',
+    'sd.black-marquino.best': 'Countertops · Vanities · Feature walls',
+    'sd.black-marquino.desc': 'Deep black granite swept with flowing silver-white streaks — dramatic when book-matched.',
     'sd.black-galaxy.tone': 'Black with golden flecks',
     'sd.black-galaxy.fin': 'Polished · Leathered · Honed',
     'sd.black-galaxy.best': 'Countertops · Vanities · Floors',
@@ -50,40 +74,32 @@
     'sd.absolute-black.fin': 'Polished · Honed · Leathered',
     'sd.absolute-black.best': 'Countertops · Vanities · Cladding',
     'sd.absolute-black.desc': 'A near-uniform black that reads like ink — the most minimal granite there is.',
-    'sd.tan-brown.tone': 'Dark brown with copper grains',
-    'sd.tan-brown.fin': 'Polished · Leathered',
-    'sd.tan-brown.best': 'Countertops · Stairs · Sills',
-    'sd.tan-brown.desc': 'Rich brown and black crystals with a warm copper glow. Forgiving and hard-wearing.',
-    'sd.steel-grey.tone': 'Charcoal and silver',
-    'sd.steel-grey.fin': 'Polished · Leathered · Flamed',
-    'sd.steel-grey.best': 'Countertops · Floors · Outdoor',
-    'sd.steel-grey.desc': 'An even salt-and-pepper grey that pairs with almost any cabinet colour.',
-    'sd.kashmir-white.tone': 'White with grey and garnet specks',
-    'sd.kashmir-white.fin': 'Polished · Honed',
-    'sd.kashmir-white.best': 'Countertops · Vanities · Floors',
-    'sd.kashmir-white.desc': 'A soft white granite flecked with grey and tiny garnets — bright, but tougher than marble.',
-    'sd.calacatta.tone': 'Bright white, bold grey veins',
-    'sd.calacatta.fin': 'Polished · Honed',
-    'sd.calacatta.best': 'Islands · Vanities · Feature walls',
-    'sd.calacatta.desc': 'Bold, dramatic veining on a bright white ground — the statement marble.',
-    'sd.carrara.tone': 'Soft white-grey',
-    'sd.carrara.fin': 'Polished · Honed',
-    'sd.carrara.best': 'Vanities · Floors · Walls',
-    'sd.carrara.desc': 'Soft, feathery grey veins on white. Classic, calm and timeless.',
-    'sd.crema-marfil.tone': 'Warm cream',
-    'sd.crema-marfil.fin': 'Polished · Honed',
-    'sd.crema-marfil.best': 'Floors · Walls · Stairs',
-    'sd.crema-marfil.desc': 'A warm cream marble with delicate veining — a natural choice for bright floors and majlis.',
-    'sd.emperador-dark.tone': 'Chocolate brown, caramel veins',
-    'sd.emperador-dark.fin': 'Polished · Honed',
-    'sd.emperador-dark.best': 'Feature walls · Vanities · Tables',
-    'sd.emperador-dark.desc': 'Deep chocolate tones laced with caramel veins. Warm, rich and enveloping.',
-    'sd.nero-marquina.tone': 'Black with white veins',
-    'sd.nero-marquina.fin': 'Polished · Honed',
-    'sd.nero-marquina.best': 'Vanities · Walls · Floors',
-    'sd.nero-marquina.desc': 'Jet-black marble with crisp white veining — graphic and unmistakable.',
+    'sd.carara-white.tone': 'White with soft grey veins',
+    'sd.carara-white.fin': 'Glossy',
+    'sd.carara-white.best': 'Countertops · Vanities · Walls',
+    'sd.carara-white.desc': 'Large-format porcelain with soft grey Carrara-style veining. 80 × 240 cm, 15 mm thick, glossy finish.',
+    'sd.arabescato-white.tone': 'White with bold grey veins',
+    'sd.arabescato-white.fin': 'Glossy',
+    'sd.arabescato-white.best': 'Islands · Feature walls · Vanities',
+    'sd.arabescato-white.desc': 'Porcelain slab with bold, graphic grey veining in the Arabescato style. 320 × 160 cm.',
+    'sd.calacatta-gold.tone': 'White with golden veins',
+    'sd.calacatta-gold.fin': 'Glossy',
+    'sd.calacatta-gold.best': 'Islands · Vanities · Feature walls',
+    'sd.calacatta-gold.desc': 'Warm white porcelain with sweeping gold and taupe veins — the look of Calacatta marble with the easy care of porcelain.',
+    'sd.star-white.tone': 'White with mirror flecks',
+    'sd.star-white.fin': 'Polished',
+    'sd.star-white.best': 'Countertops · Islands · Vanities',
+    'sd.star-white.desc': 'Bright white quartz with tiny mirror flecks that sparkle in the light. Non-porous and easy to clean.',
+    'sd.flower-white.tone': 'White with soft grey flecks',
+    'sd.flower-white.fin': 'Polished',
+    'sd.flower-white.best': 'Countertops · Vanities · Tables',
+    'sd.flower-white.desc': 'White quartz scattered with soft grey flecks — bright, practical and forgiving in everyday use.',
+    'sd.pure-white.tone': 'Solid, clean white',
+    'sd.pure-white.fin': 'Polished',
+    'sd.pure-white.best': 'Countertops · Islands · Vanities',
+    'sd.pure-white.desc': 'A clean, solid white with no pattern — the minimal choice for modern kitchens.',
 
-    'msg.default': 'Hello Al Kawakeb, I would like to ask about your granite and marble.',
+    'msg.default': 'Hello Al Kawakeb, I would like to ask about your stones.',
     'msg.stone': 'Hello Al Kawakeb, I would like to ask about {stone}.',
     'notice.copied': 'Message copied — paste it into our Instagram chat.',
     'nav.menu': 'Menu', 'nav.close': 'Close',
@@ -319,8 +335,8 @@
       else if (type === 'instagram' && CFG.instagram) a.href = 'https://www.instagram.com/' + CFG.instagram + '/';
       else if (type === 'threads' && CFG.threads) a.href = 'https://www.threads.com/@' + CFG.threads;
       else if (type === 'whatsapp') { if (CFG.whatsapp) a.href = waLink(t('msg.default')); }
-      else if (type === 'call') { if (CFG.phone) { a.href = 'tel:' + CFG.phone.replace(/[^+\d]/g, ''); a.hidden = false; } else a.hidden = true; }
-      else if (type === 'email') { if (CFG.email) a.href = 'mailto:' + CFG.email; }
+      else if (type === 'call') { var ph = CFG[a.getAttribute('data-cfg') || 'phone']; if (ph) { a.href = 'tel:' + ph.replace(/[^+\d]/g, ''); a.hidden = false; } else a.hidden = true; }
+      else if (type === 'email') { var em = CFG[a.getAttribute('data-cfg') || 'email']; if (em) a.href = 'mailto:' + em; }
     });
     $$('[data-show-if]').forEach(function (el) { el.hidden = !CFG[el.getAttribute('data-show-if')]; });
     $$('[data-config-text]').forEach(function (el) { el.textContent = CFG[el.getAttribute('data-config-text')] || ''; });
@@ -570,7 +586,7 @@
     function meta(i) {
       var b = btns[i], key = b.getAttribute('data-stone');
       if (nameEl) nameEl.textContent = t('st.' + key);
-      if (infoEl) infoEl.textContent = t('type.' + b.getAttribute('data-type')) + ' · ' + t('origin.' + b.getAttribute('data-origin'));
+      if (infoEl) infoEl.textContent = t('type.' + b.getAttribute('data-type')) + ' · ' + t('sd.' + key + '.tone');
     }
 
     function select(i, user) {
@@ -862,16 +878,18 @@
      14. STONES PAGE
      ====================================================================== */
   var STONES = [
-    { key: 'black-galaxy', type: 'granite', origin: 'india' },
-    { key: 'absolute-black', type: 'granite', origin: 'india' },
-    { key: 'tan-brown', type: 'granite', origin: 'india' },
-    { key: 'steel-grey', type: 'granite', origin: 'india' },
-    { key: 'kashmir-white', type: 'granite', origin: 'india' },
-    { key: 'calacatta', type: 'marble', origin: 'italy' },
-    { key: 'carrara', type: 'marble', origin: 'italy' },
-    { key: 'crema-marfil', type: 'marble', origin: 'spain' },
-    { key: 'emperador-dark', type: 'marble', origin: 'spain' },
-    { key: 'nero-marquina', type: 'marble', origin: 'spain' }
+    { key: 'p-white', type: 'granite' },
+    { key: 'cheema-pink', type: 'granite' },
+    { key: 'crystal-yellow', type: 'granite' },
+    { key: 'black-marquino', type: 'granite' },
+    { key: 'black-galaxy', type: 'granite' },
+    { key: 'absolute-black', type: 'granite' },
+    { key: 'carara-white', type: 'porcelain' },
+    { key: 'arabescato-white', type: 'porcelain' },
+    { key: 'calacatta-gold', type: 'porcelain' },
+    { key: 'star-white', type: 'quartz' },
+    { key: 'flower-white', type: 'quartz' },
+    { key: 'pure-white', type: 'quartz' }
   ];
 
   function initFilters(scope, itemSel, attr, onChange) {
@@ -900,7 +918,7 @@
   function initStones() {
     var grid = $('[data-stones]');
     if (!grid) return;
-    initFilters(d, '.stone-card', 'data-type');
+    initFilters(d, '.stone-card, .stones-group', 'data-type');
 
     var dlg = $('[data-stone-dialog]');
     if (!dlg || typeof dlg.showModal !== 'function') return;
@@ -910,10 +928,10 @@
     function fill(i) {
       idx = (i + STONES.length) % STONES.length;
       var s = STONES[idx];
-      im.src = 'assets/img/stones/' + s.key + '.jpg';
+      im.src = 'assets/img/slabs/' + s.key + '.jpg';
       im.alt = t('st.' + s.key);
-      loupe.style.backgroundImage = 'url(assets/img/stones/' + s.key + '.jpg)';
-      $('[data-sv-eyebrow]', dlg).textContent = t('type.' + s.type) + ' · ' + t('origin.' + s.origin);
+      loupe.style.backgroundImage = 'url(assets/img/slabs/' + s.key + '.jpg)';
+      $('[data-sv-eyebrow]', dlg).textContent = t('type.' + s.type);
       $('[data-sv-num]', dlg).textContent = (idx < 9 ? '0' : '') + (idx + 1) + ' / ' + STONES.length;
       $('[data-sv-name]', dlg).textContent = t('st.' + s.key);
       $('[data-sv-desc]', dlg).textContent = t('sd.' + s.key + '.desc');

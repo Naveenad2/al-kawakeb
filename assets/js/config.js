@@ -7,16 +7,19 @@ window.AK_CONFIG = {
   name: 'Al Kawakeb Marble & Granite',
   nameAr: 'الكواكب للرخام والجرانيت',
 
-  // Phone shown on the site, e.g. '+973 1700 0000'. Leave '' to hide.
-  phone: '',
+  // Phone numbers shown on the site. Leave '' to hide.
+  phone: '+973 3895 4321',
+  phone2: '+973 3600 5889',
+  phone3: '+91 98455 10662',
 
   // WhatsApp number, digits only with country code, e.g. '97333000000'.
   // When set, every "Message us" button and the enquiry form open WhatsApp.
   // When empty, they open the Instagram chat instead.
-  whatsapp: '',
+  whatsapp: '97338954321',
 
-  // Email address, e.g. 'info@example.com'. Leave '' to hide.
-  email: '',
+  // Email addresses. Leave '' to hide.
+  email: 'info@alkawakeb.bh',
+  email2: 'alkawakebgranites@gmail.com',
 
   instagram: 'alkawakebgranites',
   threads: 'alkawakebgranites',

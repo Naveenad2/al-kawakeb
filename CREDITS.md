@@ -1,6 +1,10 @@
 # Image credits
 
-The photographs in `assets/img/` are **placeholder stock photos** used to show the design.
+**Al Kawakeb's own photos** (supplied by the owner, December 2026): `assets/img/slabs/*` (stone swatches,
+except the three quartz swatches and Black Absolute, which are drawn illustrations) and `assets/img/slab-*.jpg`
+(slabs in stock). No credit needed.
+
+The other photographs in `assets/img/` are **placeholder stock photos** used to show the design.
 They do not show Al Kawakeb's own projects. Replace them with the shop's own photos
 (same file names, same sizes) before publishing — see the notes at the end.
 
@@ -31,14 +35,30 @@ All are free to use under the [Unsplash License](https://unsplash.com/license) o
 | `texture-granite.jpg` / `texture-granite-sm.jpg` | [Unsplash — kXZDckruYlg](https://unsplash.com/photos/kXZDckruYlg) |
 | `texture-quartzite.jpg` / `texture-quartzite-sm.jpg` | [Unsplash — zxQ6bSkHVC0](https://unsplash.com/photos/zxQ6bSkHVC0) |
 | `quarry-carrara.jpg` / `quarry-carrara-sm.jpg` | [Unsplash — fobNVvDUI2A](https://unsplash.com/photos/fobNVvDUI2A) |
-| `yard-slabs.jpg` / `yard-slabs-sm.jpg` | [Pexels — 30112371](https://www.pexels.com/photo/30112371/) |
-| `yard-slabs-2.jpg` / `yard-slabs-2-sm.jpg` | [Pexels — 30112372](https://www.pexels.com/photo/30112372/) |
-| `workshop-bridge-saw.jpg` / `workshop-bridge-saw-sm.jpg` | [Pexels — 30112375](https://www.pexels.com/photo/30112375/) |
-| `workshop-cutting.jpg` / `workshop-cutting-sm.jpg` | [Pexels — 33497138](https://www.pexels.com/photo/33497138/) |
-| `quarry-machinery.jpg` / `quarry-machinery-sm.jpg` | [Pexels — 36499164](https://www.pexels.com/photo/36499164/) |
-| `quarry-blocks.jpg` / `quarry-blocks-sm.jpg` | [Pexels — 17385942](https://www.pexels.com/photo/17385942/) |
 | `panels-black-gold.jpg` / `panels-black-gold-sm.jpg` | [Pexels — 40080974](https://www.pexels.com/photo/40080974/) |
-| `warehouse-blocks.jpg` / `warehouse-blocks-sm.jpg` | [Pexels — 5827062](https://www.pexels.com/photo/5827062/) |
+| `kitchen-marble-counter.jpg` / `kitchen-marble-counter-sm.jpg` | [Unsplash — GliaHAJ3_5A](https://unsplash.com/photos/GliaHAJ3_5A) |
+| `kitchen-granite-island.jpg` / `kitchen-granite-island-sm.jpg` | [Pexels — 10827398](https://www.pexels.com/photo/10827398/) |
+| `kitchen-granite-bar.jpg` / `kitchen-granite-bar-sm.jpg` | [Pexels — 4135720](https://www.pexels.com/photo/4135720/) |
+| `kitchen-dark-granite.jpg` / `kitchen-dark-granite-sm.jpg` | [Pexels — 7028069](https://www.pexels.com/photo/7028069/) |
+| `kitchen-marble-backsplash.jpg` / `kitchen-marble-backsplash-sm.jpg` | [Pexels — 11701162](https://www.pexels.com/photo/11701162/) |
+| `kitchen-marble-breakfast.jpg` / `kitchen-marble-breakfast-sm.jpg` | [Pexels — 3718505](https://www.pexels.com/photo/3718505/) |
+| `kitchen-stone-backsplash.jpg` / `kitchen-stone-backsplash-sm.jpg` | [Pexels — 6032225](https://www.pexels.com/photo/6032225/) |
+| `kitchen-sink-marble.jpg` / `kitchen-sink-marble-sm.jpg` | [Pexels — 34295401](https://www.pexels.com/photo/34295401/) |
+| `bath-green-malachite.jpg` / `bath-green-malachite-sm.jpg` | [Unsplash — L6LSzjhWI0Y](https://unsplash.com/photos/L6LSzjhWI0Y) |
+| `bath-double-vanity.jpg` / `bath-double-vanity-sm.jpg` | [Pexels — 11701114](https://www.pexels.com/photo/11701114/) |
+| `bath-hotel-marble.jpg` / `bath-hotel-marble-sm.jpg` | [Pexels — 16113326](https://www.pexels.com/photo/16113326/) |
+| `bath-arabescato.jpg` / `bath-arabescato-sm.jpg` | [Pexels — 6585758](https://www.pexels.com/photo/6585758/) |
+| `bath-black-counter.jpg` / `bath-black-counter-sm.jpg` | [Pexels — 6920611](https://www.pexels.com/photo/6920611/) |
+| `bath-black-stone.jpg` / `bath-black-stone-sm.jpg` | [Pexels — 7195721](https://www.pexels.com/photo/7195721/) |
+| `bath-black-marble.jpg` / `bath-black-marble-sm.jpg` | [Pexels — 8142049](https://www.pexels.com/photo/8142049/) |
+| `bath-white-marble.jpg` / `bath-white-marble-sm.jpg` | [Pexels — 7534538](https://www.pexels.com/photo/7534538/) |
+| `stairs-dark-stone.jpg` / `stairs-dark-stone-sm.jpg` | [Unsplash — CaPQzBLQFWQ](https://unsplash.com/photos/CaPQzBLQFWQ) |
+| `lobby-marble-desk.jpg` / `lobby-marble-desk-sm.jpg` | [Unsplash — pt0nGH-NvoA](https://unsplash.com/photos/pt0nGH-NvoA) |
+| `floor-marble-closeup.jpg` / `floor-marble-closeup-sm.jpg` | [Unsplash — qEQTujie8vg](https://unsplash.com/photos/qEQTujie8vg) |
+| `dining-stone-table.jpg` / `dining-stone-table-sm.jpg` | [Pexels — 27945011](https://www.pexels.com/photo/27945011/) |
+| `dining-black-table.jpg` / `dining-black-table-sm.jpg` | [Pexels — 6920617](https://www.pexels.com/photo/6920617/) |
+| `living-marble-fireplace.jpg` / `living-marble-fireplace-sm.jpg` | [Unsplash — WgkA3CSFrjc](https://unsplash.com/photos/WgkA3CSFrjc) |
+| `texture-statuario.jpg` / `texture-statuario-sm.jpg` | [Pexels — 3847494](https://www.pexels.com/photo/3847494/) |
 
 ## Stone textures
 

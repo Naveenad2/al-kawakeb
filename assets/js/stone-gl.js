@@ -18,7 +18,10 @@
     'carrara': 6,
     'crema-marfil': 7,
     'emperador-dark': 8,
-    'nero-marquina': 9
+    'nero-marquina': 9,
+    // names used by the current collection
+    'black-marquino': 9,
+    'calacatta-gold': 5
   };
 
   var VERT = [
@@ -309,10 +312,10 @@
     '  float sec = vein(c2.x, px * 3.0 * t2 * c2.z, px);',
     '  vec4 c3 = crack(p, 1.20, 8.0, 1.3, 0.7, 0.10, vec2(3.3, 8.1));',
     '  float hair = vein(c3.x, px * 1.1 * c3.z * smoothstep(0.45, 0.9, n01(p * 3.4 + 6.0)), px);',
-    '  vec3 grey = mix(vec3(0.38, 0.365, 0.34), vec3(0.56, 0.50, 0.41), n01(p * 2.6 + 4.0));',
+    '  vec3 grey = mix(vec3(0.52, 0.42, 0.27), vec3(0.72, 0.58, 0.36), n01(p * 2.6 + 4.0));',
     '  vec3 col = mix(base, vec3(0.885, 0.835, 0.73), halo * 0.42);',
     '  col = mix(col, vec3(0.70, 0.68, 0.64), hair * 0.16);',
-    '  col = mix(col, vec3(0.60, 0.58, 0.55), sec * 0.50);',
+    '  col = mix(col, vec3(0.68, 0.60, 0.48), sec * 0.50);',
     '  col = mix(col, grey * 1.12, max(v1b, v2b) * 0.70);',
     '  col = mix(col, grey, max(v1, v2) * 0.94);',
     '  return col;',
