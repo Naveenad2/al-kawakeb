@@ -1,8 +1,12 @@
 # Image credits
 
-**Al Kawakeb's own photos** (supplied by the owner, December 2026): `assets/img/slabs/*` (stone swatches,
-except the three quartz swatches and Black Absolute, which are drawn illustrations) and `assets/img/slab-*.jpg`
-(slabs in stock). No credit needed.
+**Supplied by the owner** (December 2026): `assets/img/slabs/*` (stone swatches), `assets/img/slab-*.jpg`
+(slab photos), `assets/img/porcelain-box.jpg` and `assets/img/founder.jpg`. Some of the slab photos are
+supplier pictures forwarded by the owner, so check they may be used before publishing:
+
+- `slab-crystal-blue.jpg` carries a **StoneContact.com** watermark. `slabs/crystal-blue.jpg` is cropped from it.
+  Replace both with Al Kawakeb's own photo.
+- `slabs/star-white.jpg` is a drawn illustration. No photo has been supplied yet.
 
 The other photographs in `assets/img/` are **placeholder stock photos** used to show the design.
 They do not show Al Kawakeb's own projects. Replace them with the shop's own photos

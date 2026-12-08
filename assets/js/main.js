@@ -47,7 +47,13 @@
     'st.star-white': 'Star White',
     'st.flower-white': 'Flower White',
     'st.pure-white': 'Pure White',
-    'type.granite': 'Granite', 'type.porcelain': 'Porcelain', 'type.quartz': 'Quartz', 'type.marble': 'Marble',
+    'st.crystal-blue': 'Crystal Blue',
+    'st.white-galaxy': 'White Galaxy',
+    'st.blue-star': 'Blue Star',
+    'st.grey-quartz': 'Grey Quartz',
+    'st.beige-quartz': 'Beige Quartz',
+    'st.black-white': 'Black & White',
+    'type.granite': 'Granite', 'type.porcelain': 'Porcelain', 'type.quartz': 'Artificial Quartz', 'type.marble': 'Marble',
     'origin.india': 'India',
 
     'sd.p-white.tone': 'White with grey and black specks',
@@ -90,14 +96,39 @@
     'sd.star-white.fin': 'Polished',
     'sd.star-white.best': 'Countertops · Islands · Vanities',
     'sd.star-white.desc': 'Bright white quartz with tiny mirror flecks that sparkle in the light. Non-porous and easy to clean.',
-    'sd.flower-white.tone': 'White with soft grey flecks',
+    'sd.flower-white.tone': 'Warm white with fine grey veins',
     'sd.flower-white.fin': 'Polished',
     'sd.flower-white.best': 'Countertops · Vanities · Tables',
-    'sd.flower-white.desc': 'White quartz scattered with soft grey flecks — bright, practical and forgiving in everyday use.',
+    'sd.flower-white.desc': 'Warm white quartz with a network of fine grey veins — a marble look that needs no sealing.',
     'sd.pure-white.tone': 'Solid, clean white',
     'sd.pure-white.fin': 'Polished',
     'sd.pure-white.best': 'Countertops · Islands · Vanities',
     'sd.pure-white.desc': 'A clean, solid white with no pattern — the minimal choice for modern kitchens.',
+
+    'sd.crystal-blue.tone': 'Blue-grey with black crystals',
+    'sd.crystal-blue.fin': 'Polished',
+    'sd.crystal-blue.best': 'Countertops · Floors · Stairs',
+    'sd.crystal-blue.desc': 'Dense blue-grey crystals set in deep black — a cool, distinctive granite for kitchens, floors and steps.',
+    'sd.white-galaxy.tone': 'Soft white with fine crystal specks',
+    'sd.white-galaxy.fin': 'Polished',
+    'sd.white-galaxy.best': 'Countertops · Vanities · Islands',
+    'sd.white-galaxy.desc': 'A soft white quartz full of fine crystal specks — calm, bright and forgiving in everyday use.',
+    'sd.blue-star.tone': 'Light, with blue-grey veins',
+    'sd.blue-star.fin': 'Polished',
+    'sd.blue-star.best': 'Countertops · Islands · Feature walls',
+    'sd.blue-star.desc': 'Light quartz with blue-grey veins winding between smooth, open areas.',
+    'sd.grey-quartz.tone': 'Grey with white and dark swirls',
+    'sd.grey-quartz.fin': 'Polished',
+    'sd.grey-quartz.best': 'Countertops · Islands · Reception desks',
+    'sd.grey-quartz.desc': 'Smoky grey quartz swirled with white and charcoal — plenty of movement, and easy to keep clean.',
+    'sd.beige-quartz.tone': 'Warm beige with cream swirls',
+    'sd.beige-quartz.fin': 'Polished',
+    'sd.beige-quartz.best': 'Countertops · Vanities · Tables',
+    'sd.beige-quartz.desc': 'Warm beige quartz with cream and golden swirls — welcoming in kitchens, bathrooms and majlis.',
+    'sd.black-white.tone': 'Black with white veins',
+    'sd.black-white.fin': 'Polished',
+    'sd.black-white.best': 'Islands · Vanities · Feature walls',
+    'sd.black-white.desc': 'Deep black quartz broken by bright white veins — a bold look for islands and feature walls.',
 
     'msg.default': 'Hello Al Kawakeb, I would like to ask about your stones.',
     'msg.stone': 'Hello Al Kawakeb, I would like to ask about {stone}.',
@@ -325,7 +356,11 @@
     if (win) { try { win.opener = null; } catch (e) {} return; }
     (ready || Promise.resolve()).then(function () { location.href = url; });
   }
-  function stoneMessage(key) { return key ? t('msg.stone').replace('{stone}', t('st.' + key)) : t('msg.default'); }
+  function stoneMessage(key) {
+    if (!key) return t('msg.default');
+    var s = STONES.filter(function (x) { return x.key === key; })[0];
+    return t('msg.stone').replace('{stone}', t('st.' + key) + (s ? ' (' + t('type.' + s.type) + ')' : ''));
+  }
 
   function applyConfig() {
     $$('[data-cta]').forEach(function (a) {
@@ -456,9 +491,12 @@
     if (open) { header.classList.remove('is-hidden'); var first = $('a', menu); if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 400); }
   }
   function closeMenu() { if (html.classList.contains('menu-open')) setMenu(false); }
-  if (menuBtn) menuBtn.addEventListener('click', function () { setMenu(!html.classList.contains('menu-open')); });
+  if (menuBtn) menuBtn.addEventListener('click', function (e) {
+    if (menu) menu.classList.toggle('by-pointer', e.detail > 0); // no focus ring after a tap or click
+    setMenu(!html.classList.contains('menu-open'));
+  });
   if (menu) $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { closeMenu(); }); });
-  d.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  d.addEventListener('keydown', function (e) { if (menu) menu.classList.remove('by-pointer'); if (e.key === 'Escape') closeMenu(); });
   onMQ(mq('(min-width: 1024px)'), function (m) { if (m.matches) closeMenu(); });
 
   $$('[data-lang-toggle]').forEach(function (b) {
@@ -664,16 +702,23 @@
      ====================================================================== */
   function initMarquee() {
     $$('[data-marquee]').forEach(function (m) {
-      var track = $('.marquee-track', m), group = $('.marquee-group', m);
+      var track = $('.marquee-track', m), group = $('.marquee-group', m), cloned = false;
       function clone() {
+        cloned = true;
         $$('.marquee-group.clone', track).forEach(function (c) { c.remove(); });
         var c = group.cloneNode(true);
         c.classList.add('clone');
         $$('[data-i18n]', c).forEach(function (el) { el.removeAttribute('data-i18n'); });
         track.appendChild(c);
       }
-      clone();
-      d.addEventListener('ak:lang', clone);
+      // Cloned photos download at once, so photo strips are only cloned when they are close to view.
+      if (m.classList.contains('reel') && 'IntersectionObserver' in w) {
+        var near = new IntersectionObserver(function (en) {
+          if (en.some(function (x) { return x.isIntersecting; })) { near.disconnect(); clone(); }
+        }, { rootMargin: '700px 0px' });
+        near.observe(m);
+      } else clone();
+      d.addEventListener('ak:lang', function () { if (cloned) clone(); });
       if ('IntersectionObserver' in w) new IntersectionObserver(function (en) { m.classList.toggle('is-paused', !en[0].isIntersecting); }).observe(m);
     });
   }
@@ -881,15 +926,21 @@
     { key: 'p-white', type: 'granite' },
     { key: 'cheema-pink', type: 'granite' },
     { key: 'crystal-yellow', type: 'granite' },
+    { key: 'crystal-blue', type: 'granite' },
     { key: 'black-marquino', type: 'granite' },
     { key: 'black-galaxy', type: 'granite' },
     { key: 'absolute-black', type: 'granite' },
     { key: 'carara-white', type: 'porcelain' },
     { key: 'arabescato-white', type: 'porcelain' },
     { key: 'calacatta-gold', type: 'porcelain' },
-    { key: 'star-white', type: 'quartz' },
     { key: 'flower-white', type: 'quartz' },
-    { key: 'pure-white', type: 'quartz' }
+    { key: 'pure-white', type: 'quartz' },
+    { key: 'star-white', type: 'quartz' },
+    { key: 'white-galaxy', type: 'quartz' },
+    { key: 'blue-star', type: 'quartz' },
+    { key: 'grey-quartz', type: 'quartz' },
+    { key: 'beige-quartz', type: 'quartz' },
+    { key: 'black-white', type: 'quartz' }
   ];
 
   function initFilters(scope, itemSel, attr, onChange) {
@@ -918,7 +969,12 @@
   function initStones() {
     var grid = $('[data-stones]');
     if (!grid) return;
-    initFilters(d, '.stone-card, .stones-group', 'data-type');
+    // Quartz lives in its own section, so whole sections step aside as you filter.
+    var natural = $('[data-natural]'), quartz = $('[data-quartz]');
+    initFilters(d, '.stone-card, .stones-group', 'data-type', function (f) {
+      if (natural) natural.hidden = f === 'quartz';
+      if (quartz) quartz.hidden = f !== 'all' && f !== 'quartz';
+    });
 
     var dlg = $('[data-stone-dialog]');
     if (!dlg || typeof dlg.showModal !== 'function') return;
@@ -1184,7 +1240,8 @@
       fieldErr('phone', digits.length >= 7 ? '' : t('form.err.phone')); if (digits.length < 7) ok = false;
       if (!ok) { var bad = $('.has-error input', form); if (bad) bad.focus(); return; }
       var sel = function (s) { return s.options[s.selectedIndex] ? s.options[s.selectedIndex].text : ''; };
-      var lines = [t('form.msg.head'), '', t('form.msg.name') + ': ' + name, t('form.msg.phone') + ': ' + phone, t('form.msg.project') + ': ' + sel(el.project), t('form.msg.stone') + ': ' + sel(el.stone)];
+      var group = function (s) { var g = s.options[s.selectedIndex] && s.options[s.selectedIndex].parentNode; return g && g.label ? ' (' + g.label + ')' : ''; };
+      var lines = [t('form.msg.head'), '', t('form.msg.name') + ': ' + name, t('form.msg.phone') + ': ' + phone, t('form.msg.project') + ': ' + sel(el.project), t('form.msg.stone') + ': ' + sel(el.stone) + group(el.stone)];
       if (el.size.value.trim()) lines.push(t('form.msg.size') + ': ' + el.size.value.trim());
       if (el.message.value.trim()) lines.push('', t('form.msg.notes') + ': ' + el.message.value.trim());
       var text = lines.join('\n');
